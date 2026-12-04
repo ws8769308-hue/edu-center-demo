@@ -1,0 +1,534 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>سنتر المتفوق | سنتر دروس تعليمي</title>
+<meta name="description" content="سنتر دروس تعليمي لطلاب المدارس: مجموعات صغيرة، مدرسين متخصصين، ومتابعة أسبوعية مع ولي الأمر. من أولى إعدادي إلى تالتة ثانوي.">
+<meta name="theme-color" content="#0B2447">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip-link" href="#main">تخطَّ إلى المحتوى</a>
+
+<div class="demo-bar" id="demoBar">
+  <div class="wrap demo-bar-inner">
+    <span class="demo-dot" aria-hidden="true"></span>
+    <p><strong>نسخة تجريبية أولى.</strong> كل نص مظلّل بالأصفر (زي سنتر المتفوق) مكان مؤقت، وبيتبدّل بسهولة بالبيانات الحقيقية.</p>
+    <button type="button" class="demo-close" id="demoClose" aria-label="إخفاء التنبيه">×</button>
+  </div>
+</div>
+
+<header class="site-header" id="siteHeader">
+  <div class="wrap header-inner">
+    <a class="brand" href="#top" aria-label="سنتر المتفوق — الصفحة الرئيسية">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M4 5.5A1.5 1.5 0 0 1 5.5 4H11v16H5.5A1.5 1.5 0 0 1 4 18.5z"/>
+          <path d="M20 5.5A1.5 1.5 0 0 0 18.5 4H13v16h5.5A1.5 1.5 0 0 0 20 18.5z"/>
+        </svg>
+      </span>
+      <span class="brand-text">
+        <strong>سنتر المتفوق</strong>
+        <small>سنتر دروس تعليمي</small>
+      </span>
+    </a>
+
+    <nav class="site-nav" id="siteNav" aria-label="أقسام الموقع">
+      <a href="#about">عن السنتر</a>
+      <a href="#subjects">المواد والمراحل</a>
+      <a href="#team">المدرسين</a>
+      <a href="#schedule">الجدول والمجموعات</a>
+      <a href="#why">ليه إحنا</a>
+      <a href="#reviews">آراء الطلاب</a>
+    </nav>
+
+    <div class="header-actions">
+      <a class="btn btn-primary btn-sm header-cta" href="#register">احجز مكانك</a>
+      <button type="button" class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav" aria-label="فتح القائمة">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- ================= HERO ================= -->
+  <section class="hero" id="top">
+    <div class="hero-glow" aria-hidden="true"></div>
+    <div class="wrap hero-inner">
+      <div class="hero-copy">
+        <p class="hero-eyebrow">من أولى إعدادي لحد تالتة ثانوي</p>
+        <h1>سنتر المتفوق: مجموعات صغيرة، شرح مبسّط، ونتيجة تبان في الامتحان</h1>
+        <p class="hero-lead">
+          من أولى إعدادي لحد تالتة ثانوي: مدرسين متخصصين لكل مادة، جدول مرن،
+          ومتابعة أسبوعية بتوصل لولي الأمر. مكان محدود في كل مجموعة عشان كل طالب ياخد حقه.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-accent" href="#register">احجز مكانك</a>
+          <a class="btn btn-ghost" href="#schedule">شوف الجدول والمجموعات</a>
+        </div>
+        <ul class="hero-chips">
+          <li>إعدادي وثانوي</li>
+          <li>مجموعات صغيرة</li>
+          <li>متابعة مع ولي الأمر</li>
+          <li>مراجعات قبل الامتحانات</li>
+        </ul>
+      </div>
+
+      <aside class="hero-card" aria-label="طريقة الحجز في ثلاث خطوات">
+        <h2 class="hero-card-title">ابدأ في ٣ خطوات</h2>
+        <ol class="steps">
+          <li>
+            <span class="step-num">١</span>
+            <div><strong>اختار المرحلة والمادة</strong><span>من صفحة المواد أو من الجدول تحت.</span></div>
+          </li>
+          <li>
+            <span class="step-num">٢</span>
+            <div><strong>ابعت طلب الحجز</strong><span>املأ الفورم، والطلب يوصلنا على واتساب على طول.</span></div>
+          </li>
+          <li>
+            <span class="step-num">٣</span>
+            <div><strong>نتأكد من المكان والميعاد</strong><span>نرد عليك ونثبّت المجموعة والميعاد المناسب.</span></div>
+          </li>
+        </ol>
+        <a class="hero-card-link" href="#register">روح لفورم الحجز ←</a>
+      </aside>
+    </div>
+  </section>
+
+  <!-- ================= ABOUT ================= -->
+  <section class="section" id="about">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">عن السنتر</p>
+        <h2>مكان هادي للطلاب، وشرح مبسّط بدل الحفظ</h2>
+        <p class="section-sub">
+          <span class="ph">نبذة قصيرة عن السنتر</span> — استبدل النص ده بوصف حقيقي:
+          إمتى بدأ، مين اللي بيديره، وعدد الطلاب في المجموعة.
+        </p>
+      </div>
+
+      <div class="about-grid">
+        <div class="about-text">
+          <p>
+            بنشرح الدرس من الأساس، وبعدين بنحلّ مع الطالب أمثلة وامتحانات على نفس النمط اللي
+            بييجي في المدرسة. كل حصة ليها ورقة عمل، وكل أسبوع فيه تقييم قصير يوضّح للطالب
+            وولي الأمر المستوى الحقيقي قبل الامتحان.
+          </p>
+          <p>
+            القاعات مجهزة وعدد الطلاب في المجموعة محدود، عشان المدرس يقدر يتابع كل طالب
+            بنفسه ويصحّح الواجب في الحصة. <span class="ph">جملة عن مواعيد العمل أو المكان</span>.
+          </p>
+          <ul class="ticks">
+            <li>شرح من الأساس مع أمثلة وتمارين محلولة</li>
+            <li>ورقة عمل وواجب بعد كل حصة</li>
+            <li>تقييم أسبوعي وتقرير لولي الأمر</li>
+          </ul>
+        </div>
+
+        <div class="about-panel">
+          <h3>اللي بيميّز الحصة عندنا</h3>
+          <dl class="facts">
+            <div>
+              <dt>عدد الطلاب في المجموعة</dt>
+              <dd><span class="ph">عدد محدود</span></dd>
+            </div>
+            <div>
+              <dt>مدة الحصة</dt>
+              <dd><span class="ph">مدة الحصة</span></dd>
+            </div>
+            <div>
+              <dt>المواعيد</dt>
+              <dd><span class="ph">مواعيد المجموعات</span></dd>
+            </div>
+            <div>
+              <dt>المكان</dt>
+              <dd><span class="ph">العنوان بالتفصيل</span></dd>
+            </div>
+          </dl>
+          <p class="panel-note">الأرقام والمواعيد دي بتتظبط على حسب المجموعات المتاحة فعليًا.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= SUBJECTS & STAGES ================= -->
+  <section class="section section-alt" id="subjects">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">المواد والمراحل</p>
+        <h2>بنشرح من أولى إعدادي لحد تالتة ثانوي</h2>
+        <p class="section-sub">المواد والمراحل تحت <span class="ph">مكان مؤقت</span> — قولي المواد اللي السنتر بيشرحها فعلًا ونشيل الباقي.</p>
+      </div>
+
+      <div class="stage-grid">
+        <article class="stage-card">
+          <span class="stage-tag">إعدادي</span>
+          <h3>المرحلة الإعدادية</h3>
+          <p>شرح المنهج خطوة بخطوة، وتدريب على أسئلة الامتحان من أول الترم.</p>
+          <p class="stage-meta">أولى · تانية · تالتة إعدادي</p>
+        </article>
+        <article class="stage-card">
+          <span class="stage-tag">ثانوي</span>
+          <h3>أولى وتانية ثانوي</h3>
+          <p>تأسيس قوي في مواد المرحلة، ومتابعة شهرية بتقييم واضح.</p>
+          <p class="stage-meta">أولى ثانوي · تانية ثانوي (علمي وأدبي)</p>
+        </article>
+        <article class="stage-card">
+          <span class="stage-tag">ثانوية عامة</span>
+          <h3>تالتة ثانوي</h3>
+          <p>مراجعات مركّزة وحلّ امتحانات السنين اللي فاتت قبل الامتحان.</p>
+          <p class="stage-meta">الشعبة العلمية والأدبية</p>
+        </article>
+      </div>
+
+<div class="subject-grid">
+        <article class="subject-card">
+          <span class="subj-icon" aria-hidden="true">ع</span>
+          <h3>لغة عربية</h3>
+          <p>نحو وقراءة وبلاغة وتعبير، وتدريب على أسئلة الامتحان.</p>
+          <p class="subj-stages">إعدادي · ثانوي</p>
+        </article>
+        <article class="subject-card">
+          <span class="subj-icon" aria-hidden="true">E</span>
+          <h3>لغة إنجليزية</h3>
+          <p>قواعد وكلمات ومحادثة، وتدريب على نماذج الامتحان.</p>
+          <p class="subj-stages">إعدادي · ثانوي</p>
+        </article>
+        <article class="subject-card">
+          <span class="subj-icon" aria-hidden="true">ر</span>
+          <h3>رياضيات</h3>
+          <p>جبر وهندسة، مع حلّ مسائل متدرجة الصعوبة (وتفاضل وتكامل للثانوي).</p>
+          <p class="subj-stages">إعدادي · ثانوي</p>
+        </article>
+        <article class="subject-card">
+          <span class="subj-icon" aria-hidden="true">ع</span>
+          <h3>علوم</h3>
+          <p>شرح مبسّط بالرسومات والتجارب، وملخصات قبل الامتحان.</p>
+          <p class="subj-stages">إعدادي</p>
+        </article>
+        <article class="subject-card">
+          <span class="subj-icon" aria-hidden="true">د</span>
+          <h3>دراسات اجتماعية</h3>
+          <p>تاريخ وجغرافيا بخرائط وجداول تسهّل الحفظ والفهم.</p>
+          <p class="subj-stages">إعدادي</p>
+        </article>
+        <article class="subject-card">
+          <span class="subj-icon" aria-hidden="true">ف</span>
+          <h3>فيزياء</h3>
+          <p>مسائل محلولة خطوة بخطوة، وتدريب على أسئلة الاختيار من متعدد.</p>
+          <p class="subj-stages">ثانوي علمي</p>
+        </article>
+        <article class="subject-card">
+          <span class="subj-icon" aria-hidden="true">ك</span>
+          <h3>كيمياء</h3>
+          <p>فهم المعادلات والتفاعلات بدل الحفظ، مع مراجعة على الأسئلة المتكررة.</p>
+          <p class="subj-stages">ثانوي علمي</p>
+        </article>
+        <article class="subject-card">
+          <span class="subj-icon" aria-hidden="true">أ</span>
+          <h3>أحياء</h3>
+          <p>شرح بالصور والمخططات، ومراجعة مركّزة على الأسئلة المتكررة.</p>
+          <p class="subj-stages">ثانوي علمي</p>
+        </article>
+        <article class="subject-card">
+          <span class="subj-icon" aria-hidden="true">ت</span>
+          <h3>تاريخ وجغرافيا</h3>
+          <p>ربط الأحداث والخرائط، وتلخيص المنهج في نقاط سهلة.</p>
+          <p class="subj-stages">ثانوي أدبي</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= TEAM ================= -->
+  <section class="section" id="team">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">المدرسين</p>
+        <h2>مدرسين متخصصين، كل واحد في مادته</h2>
+        <p class="section-sub">الأسامي والصور والسنين دي <span class="ph">مكان مؤقت</span> لحد ما تبعتلي بيانات الفريق.</p>
+      </div>
+
+      <div class="team-grid">
+        <article class="team-card">
+          <div class="avatar" aria-hidden="true">م</div>
+          <h3><span class="ph">اسم المدرس الأول</span></h3>
+          <p class="team-role">مدرس <span class="ph">المادة</span></p>
+          <p class="team-bio">سنة خبرة <span class="ph">عدد السنين</span> في تدريس المرحلة <span class="ph">المرحلة</span>.</p>
+        </article>
+        <article class="team-card">
+          <div class="avatar" aria-hidden="true">م</div>
+          <h3><span class="ph">اسم المدرس الثاني</span></h3>
+          <p class="team-role">مدرس <span class="ph">المادة</span></p>
+          <p class="team-bio">سنة خبرة <span class="ph">عدد السنين</span> في تدريس المرحلة <span class="ph">المرحلة</span>.</p>
+        </article>
+        <article class="team-card">
+          <div class="avatar" aria-hidden="true">م</div>
+          <h3><span class="ph">اسم المدرس الثالث</span></h3>
+          <p class="team-role">مدرس <span class="ph">المادة</span></p>
+          <p class="team-bio">سنة خبرة <span class="ph">عدد السنين</span> في تدريس المرحلة <span class="ph">المرحلة</span>.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= SCHEDULE ================= -->
+  <section class="section section-alt" id="schedule">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">الجدول والمجموعات</p>
+        <h2>مواعيد المجموعات المتاحة</h2>
+        <p class="section-sub">الجدول ده <span class="ph">جدول تجريبي</span> — بيتغيّر على حسب المجموعات الفعلية.</p>
+      </div>
+
+      <div class="group-grid">
+        <article class="group-card">
+          <div class="group-top">
+            <span class="stage-tag">إعدادي</span>
+            <h3>مجموعة أ — رياضيات (تانية إعدادي)</h3>
+          </div>
+          <dl class="group-details">
+            <div><dt>الأيام</dt><dd><span class="ph">السبت والثلاثاء</span></dd></div>
+            <div><dt>الميعاد</dt><dd><span class="ph">4:00 – 6:00 م</span></dd></div>
+            <div><dt>الأماكن المتاحة</dt><dd><span class="ph">عدد الأماكن</span></dd></div>
+          </dl>
+          <a class="group-link" href="#register">احجز في المجموعة دي ←</a>
+        </article>
+
+        <article class="group-card">
+          <div class="group-top">
+            <span class="stage-tag">إعدادي</span>
+            <h3>مجموعة ب — علوم (أولى إعدادي)</h3>
+          </div>
+          <dl class="group-details">
+            <div><dt>الأيام</dt><dd><span class="ph">الأحد والأربع</span></dd></div>
+            <div><dt>الميعاد</dt><dd><span class="ph">5:00 – 7:00 م</span></dd></div>
+            <div><dt>الأماكن المتاحة</dt><dd><span class="ph">عدد الأماكن</span></dd></div>
+          </dl>
+          <a class="group-link" href="#register">احجز في المجموعة دي ←</a>
+        </article>
+
+        <article class="group-card">
+          <div class="group-top">
+            <span class="stage-tag">ثانوي</span>
+            <h3>مجموعة ج — فيزياء (تالتة ثانوي)</h3>
+          </div>
+          <dl class="group-details">
+            <div><dt>الأيام</dt><dd><span class="ph">الاثنين والخميس</span></dd></div>
+            <div><dt>الميعاد</dt><dd><span class="ph">6:00 – 8:00 م</span></dd></div>
+            <div><dt>الأماكن المتاحة</dt><dd><span class="ph">عدد الأماكن</span></dd></div>
+          </dl>
+          <a class="group-link" href="#register">احجز في المجموعة دي ←</a>
+        </article>
+
+        <article class="group-card">
+          <div class="group-top">
+            <span class="stage-tag">إعدادي</span>
+            <h3>مجموعة د — إنجليزي (تالتة إعدادي)</h3>
+          </div>
+          <dl class="group-details">
+            <div><dt>الأيام</dt><dd><span class="ph">السبت والأربع</span></dd></div>
+            <div><dt>الميعاد</dt><dd><span class="ph">3:00 – 5:00 م</span></dd></div>
+            <div><dt>الأماكن المتاحة</dt><dd><span class="ph">عدد الأماكن</span></dd></div>
+          </dl>
+          <a class="group-link" href="#register">احجز في المجموعة دي ←</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= WHY US ================= -->
+  <section class="section" id="why">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">ليه إحنا</p>
+        <h2>أربع حاجات بيفرقوا فعلًا في النتيجة</h2>
+      </div>
+      <ul class="why-grid">
+        <li class="why-item">
+          <span class="why-icon" aria-hidden="true">✓</span>
+          <h3>مجموعات صغيرة</h3>
+          <p>عدد الطلاب محدود في كل مجموعة، فالمدرس بيعرف مستوى كل طالب.</p>
+        </li>
+        <li class="why-item">
+          <span class="why-icon" aria-hidden="true">✓</span>
+          <h3>متابعة أسبوعية</h3>
+          <p>تقييم قصير كل أسبوع، ونتيجته بتوصل لولي الأمر في رسالة واضحة.</p>
+        </li>
+        <li class="why-item">
+          <span class="why-icon" aria-hidden="true">✓</span>
+          <h3>شرح من الأساس</h3>
+          <p>بنبدأ من اللي الطالب مش فاهمه، مش من أول المنهج، ونحلّ معاه خطوة بخطوة.</p>
+        </li>
+        <li class="why-item">
+          <span class="why-icon" aria-hidden="true">✓</span>
+          <h3>مراجعات وامتحانات</h3>
+          <p>حصص مراجعة قبل الامتحانات، وحلّ امتحانات على نفس نمط المدرسة.</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ================= REVIEWS ================= -->
+  <section class="section section-alt" id="reviews">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">آراء الطلاب</p>
+        <h2>كلام من الطلاب وأولياء الأمور</h2>
+        <p class="section-sub">التقييمات دي <span class="ph">نصوص مؤقتة</span> — لازم نستبدلها بتقييمات حقيقية موافق عليها أصحابها.</p>
+      </div>
+
+      <div class="review-grid">
+        <figure class="review-card">
+          <div class="stars" aria-label="تقييم خمس نجوم">★★★★★</div>
+          <blockquote><span class="ph">نص رأي طالب أو ولي أمر</span></blockquote>
+          <figcaption><strong><span class="ph">اسم الطالب</span></strong><span>الصف <span class="ph">الصف الدراسي</span></span></figcaption>
+        </figure>
+        <figure class="review-card">
+          <div class="stars" aria-label="تقييم خمس نجوم">★★★★★</div>
+          <blockquote><span class="ph">نص رأي طالب أو ولي أمر</span></blockquote>
+          <figcaption><strong><span class="ph">اسم ولي الأمر</span></strong><span>ولي أمر طالب في <span class="ph">الصف</span></span></figcaption>
+        </figure>
+        <figure class="review-card">
+          <div class="stars" aria-label="تقييم خمس نجوم">★★★★★</div>
+          <blockquote><span class="ph">نص رأي طالب أو ولي أمر</span></blockquote>
+          <figcaption><strong><span class="ph">اسم الطالب</span></strong><span>الصف <span class="ph">الصف الدراسي</span></span></figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= REGISTER ================= -->
+  <section class="section" id="register">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">التسجيل</p>
+        <h2>احجز مكانك في مجموعة</h2>
+        <p class="section-sub">املأ البيانات، وزرار الإرسال بيفتح واتساب برسالة فيها طلبك جاهز. مفيش بيانات بتتخزن على الموقع.</p>
+      </div>
+
+      <div class="register-grid">
+        <form class="reg-form card" id="regForm" novalidate>
+          <div class="field">
+            <label for="name">اسم الطالب أو ولي الأمر</label>
+            <input type="text" id="name" name="name" autocomplete="name" placeholder="اكتب الاسم" required>
+            <p class="field-error" id="nameError" hidden>اكتب الاسم من فضلك.</p>
+          </div>
+
+          <div class="field-row">
+            <div class="field">
+              <label for="phone">رقم الموبايل (واتساب)</label>
+              <input type="tel" id="phone" name="phone" inputmode="tel" autocomplete="tel" placeholder="01xxxxxxxxx" required>
+              <p class="field-error" id="phoneError" hidden>اكتب رقم موبايل صحيح (١٠ أرقام على الأقل).</p>
+            </div>
+            <div class="field">
+              <label for="stage">المرحلة الدراسية</label>
+              <select id="stage" name="stage" required>
+                <option value="">اختار المرحلة</option>
+                <option>أولى إعدادي</option>
+                <option>تانية إعدادي</option>
+                <option>تالتة إعدادي</option>
+                <option>أولى ثانوي</option>
+                <option>تانية ثانوي</option>
+                <option>تالتة ثانوي</option>
+              </select>
+              <p class="field-error" id="stageError" hidden>اختار المرحلة الدراسية.</p>
+            </div>
+          </div>
+
+          <div class="field-row">
+            <div class="field">
+              <label for="subject">المادة</label>
+              <select id="subject" name="subject">
+                <option value="">اختار المادة</option>
+                <option>لغة عربية</option>
+                <option>لغة إنجليزية</option>
+                <option>رياضيات</option>
+                <option>علوم</option>
+                <option>دراسات اجتماعية</option>
+                <option>فيزياء</option>
+                <option>كيمياء</option>
+                <option>أحياء</option>
+                <option>تاريخ وجغرافيا</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="group">المجموعة أو الميعاد المفضل</label>
+              <select id="group" name="group">
+                <option value="">مش محدد</option>
+                <option>مجموعة أ — رياضيات (تانية إعدادي)</option>
+                <option>مجموعة ب — علوم (أولى إعدادي)</option>
+                <option>مجموعة ج — فيزياء (تالتة ثانوي)</option>
+                <option>مجموعة د — إنجليزي (تالتة إعدادي)</option>
+                <option>ميعاد تاني (هكتبه في الملاحظات)</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="notes">ملاحظات (اختياري)</label>
+            <textarea id="notes" name="notes" rows="3" placeholder="مثال: الطالب في تالتة إعدادي، وعايز نبدأ من أول الترم."></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-block">ابعت طلب الحجز على واتساب</button>
+          <p class="form-alt">أو ابعت على الإيميل: <a id="mailLink" href="mailto:info@example.com">info@example.com</a></p>
+          <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+        </form>
+
+        <aside class="contact-card">
+          <h3>تواصل مباشر</h3>
+          <ul class="contact-list">
+            <li>
+              <span class="contact-label">واتساب / موبايل</span>
+              <a class="contact-value" id="phoneLink" href="tel:+201000000000"><span class="ph">01X XXXX XXXX</span></a>
+            </li>
+            <li>
+              <span class="contact-label">العنوان</span>
+              <span class="contact-value"><span class="ph">العنوان: الشارع – المنطقة – المحافظة</span></span>
+            </li>
+            <li>
+              <span class="contact-label">مواعيد الرد</span>
+              <span class="contact-value"><span class="ph">مثال: من 2 م لـ 9 م</span></span>
+            </li>
+          </ul>
+          <a class="btn btn-wa btn-block" id="waMain" href="https://wa.me/201000000000">كلمنا على واتساب</a>
+          <p class="panel-note">الرقم والعنوان والمواعيد فوق مكان مؤقت لحد ما تبعتلي البيانات الحقيقية.</p>
+        </aside>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <div class="footer-brand">
+      <strong>سنتر المتفوق</strong>
+      <p>سنتر دروس تعليمي — <span class="ph">جملة قصيرة عن السنتر</span>.</p>
+    </div>
+    <nav class="footer-nav" aria-label="روابط سريعة">
+      <a href="#about">عن السنتر</a>
+      <a href="#subjects">المواد والمراحل</a>
+      <a href="#schedule">الجدول</a>
+      <a href="#register">التسجيل</a>
+    </nav>
+    <div class="footer-contact">
+      <a href="tel:+201000000000"><span class="ph">01X XXXX XXXX</span></a>
+      <a href="mailto:info@example.com">info@example.com</a>
+      <span><span class="ph">العنوان</span></span>
+    </div>
+  </div>
+  <p class="footer-note wrap">© <span id="year">2026</span> سنتر المتفوق — كل الحقوق محفوظة.</p>
+</footer>
+
+<a class="wa-fab" id="waFab" href="https://wa.me/201000000000" aria-label="كلمنا على واتساب">
+  <svg viewBox="0 0 24 24" width="26" height="26" fill="currentColor" aria-hidden="true">
+    <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2zm0 18.13h-.01a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.18 8.18 0 0 1-1.26-4.36c0-4.54 3.7-8.23 8.25-8.23 2.2 0 4.27.86 5.83 2.41a8.19 8.19 0 0 1 2.41 5.83c0 4.54-3.7 8.24-8.24 8.24zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.12-.16.25-.64.81-.79.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-2-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.5.11-.11.25-.29.37-.44.12-.14.16-.25.25-.41.08-.17.04-.31-.02-.44-.06-.12-.56-1.34-.76-1.84-.2-.48-.4-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.23.25-.87.85-.87 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.47-.07 1.47-.6 1.68-1.18.21-.58.21-1.08.14-1.18-.06-.11-.23-.17-.48-.29z"/>
+  </svg>
+</a>
+
+<script src="script.js"></script>
+</body>
+</html>
