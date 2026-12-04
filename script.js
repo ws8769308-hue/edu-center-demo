@@ -1,9 +1,14 @@
 /* إعدادات قابلة للتبديل: غيّر الرقم والإيميل واسم السنتر من هنا فقط */
+/* ===== إعدادات العميل: املأ القيم دي فقط لما البيانات الحقيقية تتأكد =====
+   whatsapp: رقم بصيغة دولية بدون + (مثال: 20XXXXXXXXXX)
+   email: بريد السنتر
+   طول ما القيمتين فاضيين، الموقع في وضع النسخة التجريبية: مفيش حاجة بتتفتح أو بتتبعت. */
 const CONFIG = {
   centerName: "سنتر المتفوق",
-  whatsapp: "201000000000",            // placeholder: رقم بصيغة دولية بدون +
-  email: "info@example.com"            // placeholder
+  whatsapp: "",   // <<< رقم واتساب العميل هنا
+  email: ""       // <<< إيميل العميل هنا
 };
+const DEMO = !CONFIG.whatsapp;
 
 document.documentElement.classList.add("js");
 
@@ -24,8 +29,21 @@ window.addEventListener("scroll", () => header.classList.toggle("scrolled", wind
 $("#demoClose").addEventListener("click", () => { $("#demoBar").hidden = true; });
 $("#year").textContent = new Date().getFullYear();
 
-["#waFab", "#waMain"].forEach((s) => { $(s).href = "https://wa.me/" + CONFIG.whatsapp; });
-$("#mailLink").href = "mailto:" + CONFIG.email;
+const toast = $("#demoToast");
+let toastTimer;
+function showToast() {
+  toast.hidden = false;
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(() => { toast.hidden = true; }, 3500);
+}
+document.querySelectorAll("[data-contact]").forEach((el) => {
+  const kind = el.dataset.contact;
+  if (DEMO || (kind === "mail" && !CONFIG.email)) {
+    el.addEventListener("click", (e) => { e.preventDefault(); showToast(); });
+  } else if (kind === "wa") el.href = "https://wa.me/" + CONFIG.whatsapp;
+  else if (kind === "phone") el.href = "tel:+" + CONFIG.whatsapp;
+  else if (kind === "mail") el.href = "mailto:" + CONFIG.email;
+});
 
 /* فورم الحجز: يفتح واتساب برسالة جاهزة */
 const form = $("#regForm");
@@ -57,8 +75,12 @@ form.addEventListener("submit", (e) => {
     form.group.value && "المجموعة: " + form.group.value,
     form.notes.value.trim() && "ملاحظات: " + form.notes.value.trim()
   ].filter(Boolean);
-  const url = "https://wa.me/" + CONFIG.whatsapp + "?text=" + encodeURIComponent(lines.join("\n"));
   status.className = "form-status";
+  if (DEMO) {
+    status.textContent = "نسخة تجريبية: الطلب اتسجّل كعيّنة بس ومفيش حاجة اتبعتت لأي حد.";
+    return;
+  }
+  const url = "https://wa.me/" + CONFIG.whatsapp + "?text=" + encodeURIComponent(lines.join("\n"));
   status.textContent = "جاري فتح واتساب برسالة طلبك...";
   window.open(url, "_blank", "noopener");
 });
